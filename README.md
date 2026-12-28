@@ -35,3 +35,22 @@ Tools Used
 * GitHub
 * Markdown
 * Agile Methodology
+* Acceptance Criteria
+
+Story 1: View Available Events
+
+* Given the student is logged in.
+* When the student opens the events page.
+* Then the system should display all available events.
+
+Story 2: Register for Events
+
+* Given the student is logged in.
+* When the student selects an event and clicks Register.
+* Then the system should successfully register the student.
+
+Story 3: Add New Events
+
+* Given the admin is logged in.
+* When the admin adds a new event with valid details.
+* Then the system should save and display the new event.
